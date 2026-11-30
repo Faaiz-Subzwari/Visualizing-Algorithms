@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #111827;
+  color: #f9fafb;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #1f2937;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.page-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+.description {
+  color: #9ca3af;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.visualization-container {
+  background: #1f2937;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.visualizer {
+  height: 350px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px;
+  border-bottom: 2px solid #4b5563;
+}
+
+.bar {
+  flex: 1;
+  max-width: 55px;
+  min-width: 5px;
+  background: #3b82f6;
+  border-radius: 5px 5px 0 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  transition: height 0.15s ease;
+  position: relative;
+}
+
+.bar span {
+  position: absolute;
+  top: -22px;
+  font-size: 12px;
+}
+
+.bar.active {
+  background: #f59e0b;
+}
+
+.step-description {
+  text-align: center;
+  margin: 25px 0;
+  color: #d1d5db;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button, select {
+  background: #374151;
+  color: white;
+  border: 1px solid #4b5563;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+  background: #4b5563;
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.speed-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.visualization-container > p:last-child {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.algorithm-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.algorithm-card {
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 10px;
+  width: 280px;
+  color: white;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+
+.algorithm-card:hover {
+  transform: translateY(-5px);
+}
+
+.algorithm-card p {
+  color: #9ca3af;
+  margin: 15px 0;
+}
+
+.algorithm-card span {
+  color: #60a5fa;
+}
