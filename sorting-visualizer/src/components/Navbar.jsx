@@ -10,6 +10,7 @@ function Navbar() {
       <div className="nav-links">
         <Link to="/insertion-sort">Insertion Sort</Link>
         <Link to="/selection-sort">Selection Sort</Link>
+        <Link to="/bubble-sort">Bubble Sort</Link>
       </div>
     </nav>
   )

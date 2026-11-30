@@ -21,6 +21,11 @@ function Home() {
             <p>O(n²) Average Time Complexity</p>
             <span>Explore Algorithm →</span>
         </Link>
+        <Link to="/bubble-sort" className="algorithm-card">
+            <h2>Bubble Sort</h2>
+            <p>O(n²) Average Time Complexity</p>
+            <span>Explore Algorithm →</span>
+        </Link>
       </div>
     </main>
   )

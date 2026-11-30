@@ -10,7 +10,6 @@ function SelectionSort() {
     const [isPlaying, setIsPlaying] = useState(false)
     const [speed, setSpeed] = useState(500)
 
-    // Generate a new random array
     const generateArray = () => {
         const newArray = Array.from(
             { length: 15 },
@@ -23,7 +22,6 @@ function SelectionSort() {
         setIsPlaying(false)
     }
 
-    // Generate sorting steps
     const startSorting = () => {
         const sortingSteps = selectionSort(array)
 
@@ -32,7 +30,6 @@ function SelectionSort() {
         setIsPlaying(true)
     }
 
-    // Automatically advance through steps
     useEffect(() => {
         if (!isPlaying || steps.length === 0) return
 
@@ -48,23 +45,19 @@ function SelectionSort() {
         return () => clearTimeout(timer)
     }, [isPlaying, currentStep, steps, speed])
 
-    // Step forward
     const nextStep = () => {
         setIsPlaying(false)
-
         setCurrentStep(prev =>
             Math.min(prev + 1, steps.length - 1)
         )
     }
 
-    // Step backward
     const previousStep = () => {
         setIsPlaying(false)
 
         setCurrentStep(prev => Math.max(prev - 1, 0))
     }
 
-    // Reset visualization
     const reset = () => {
         setIsPlaying(false)
         setCurrentStep(0)
@@ -82,8 +75,8 @@ function SelectionSort() {
             <h1>Selection Sort</h1>
 
             <p className="description">
-                Insertion Sort builds a sorted array one element at a time,
-                inserting each element into its correct position.
+                Selection Sort sorts the array by iterating through the entire array, finding the smallest element,
+                and swapping it into the start of the array.
             </p>
 
             <section className="visualization-container">
