@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.70.2",
+    "wrangler": "^4.169.1"
+  }
+}
