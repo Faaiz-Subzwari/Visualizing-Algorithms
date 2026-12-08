@@ -26,6 +26,11 @@ function Home() {
             <p>O(n²) Average Time Complexity</p>
             <span>Explore Algorithm →</span>
         </Link>
+        <Link to="/counting-sort" className="algorithm-card">
+            <h2>Counting Sort</h2>
+            <p>O(n) Average Time Complexity</p>
+            <span>Explore Algorithm →</span>
+        </Link>
       </div>
     </main>
   )

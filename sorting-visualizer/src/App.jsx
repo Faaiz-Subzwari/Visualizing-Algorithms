@@ -5,6 +5,7 @@ import Home from './pages/Home'
 import InsertionSort from './pages/InsertionSort'
 import SelectionSort from './pages/SelectionSort'
 import BubbleSort from './pages/BubbleSort'
+import CountingSort from './pages/CountingSort'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
         <Route path="/insertion-sort" element={<InsertionSort />} />
         <Route path="/selection-sort" element={<SelectionSort />} />
         <Route path="/bubble-sort" element={<BubbleSort />} />
+        <Route path="/counting-sort" element={<CountingSort/>} />
       </Routes>
     </>
   )

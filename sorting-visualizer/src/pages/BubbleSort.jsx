@@ -81,8 +81,13 @@ function BubbleSort() {
             <section className="visualization-container">
 
                 <ArrayVisualizer
-                    array={displayedArray}
-                    activeIndices={currentFrame?.activeIndices || []}
+                    arrays={[
+                        {
+                            title: `Array`,
+                            values: displayedArray,
+                            activeIndices: currentFrame?.activeIndices || []
+                        }
+                    ]}
                 />
 
                 <p className="step-description">
