@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "my-app",
+  "name": "visualizing-algorithms",
   // Set this to today's date
   "compatibility_date": "2026-12-13",
   "assets": {
